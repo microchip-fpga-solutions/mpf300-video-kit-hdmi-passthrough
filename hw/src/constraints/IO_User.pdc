@@ -1,0 +1,98 @@
+# Microchip I/O Physical Design Constraints file
+
+# User I/O Constraints file 
+
+# Version: 2025.1 2025.1.0.14
+
+# Family: PolarFire , Die: MPF300T , Package: FCG1152
+
+# Date generated: Wed Jan 14 20:43:34 2026 
+
+# 
+# User Locked I/O Bank Settings
+# 
+
+# 
+# Unlocked I/O Bank Settings
+# The I/O Bank Settings can be locked by directly editing this file
+# or by making changes in the I/O Attribute Editor
+# 
+
+set_iobank -bank_name Bank0   \
+    -auto_calib true          \
+    -auto_calib_ramp_time 50
+
+set_iobank -bank_name Bank1   \
+    -auto_calib true          \
+    -auto_calib_ramp_time 50  \
+    -fixed false
+
+set_iobank -bank_name Bank2   \
+    -auto_calib true          \
+    -auto_calib_ramp_time 50
+
+set_iobank -bank_name Bank4   \
+    -auto_calib true          \
+    -auto_calib_ramp_time 50
+
+set_iobank -bank_name Bank5   \
+    -auto_calib true          \
+    -auto_calib_ramp_time 50
+
+set_iobank -bank_name Bank6   \
+    -auto_calib true          \
+    -auto_calib_ramp_time 50  \
+    -fixed false
+
+set_iobank -bank_name Bank7   \
+    -auto_calib true          \
+    -auto_calib_ramp_time 50
+
+
+# 
+# User Locked I/O settings
+# 
+
+
+# 
+# Dedicated Peripheral I/O Settings
+# 
+
+
+# 
+# Unlocked I/O settings
+# The I/Os in this section are unplaced or placed but are not locked
+# the other listed attributes have been applied
+# 
+
+
+#
+#Ports using Dedicated Pins
+
+#
+
+#set_io -port_name TCK  \
+#    -pin_name J10      \
+#    -DIRECTION INPUT
+#
+#
+#set_io -port_name TDI  \
+#    -pin_name K11      \
+#    -DIRECTION INPUT
+#
+#
+#set_io -port_name TDO  \
+#    -pin_name K9       \
+#    -DIRECTION OUTPUT
+#
+#
+#set_io -port_name TMS  \
+#    -pin_name J9       \
+#    -DIRECTION INPUT
+#
+#
+#set_io -port_name TRSTB  \
+#    -pin_name N14        \
+#    -DIRECTION INPUT
+
+

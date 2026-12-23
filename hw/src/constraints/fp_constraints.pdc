@@ -1,0 +1,34 @@
+# Microchip Physical design constraints file
+
+# Version: 2025.2 2025.2.0.14
+
+# Design Name: top 
+
+# Input Netlist Format: EDIF 
+
+# Family: PolarFire , Die: MPF300T , Package: FCG1152 , Speed grade: -1 
+
+# Date generated: Sat Mar  7 15:16:15 2026 
+
+
+#
+# Local clock constraints
+#
+
+
+#
+# Region constraints
+#
+
+
+#
+# Core cell constraints
+#
+
+set_location -inst_name HDMI_TOP_0/PF_XCVR_ERM_C0_rx/I_XCVR/LANE0 -fixed true -x 2460 -y 317
+set_location -inst_name HDMI_TOP_0/PF_XCVR_ERM_C0_rx/I_XCVR/LANE3 -fixed true -x 2460 -y 371
+set_location -inst_name Clocks_and_Resets_0/PF_XCVR_REF_CLK_C0/PF_XCVR_REF_CLK_C0_rx_0/I_IO -fixed true -x 2467 -y 371
+set_location -inst_name HDMI_TOP_0/PF_XCVR_ERM_C0_rx/I_XCVR/LANE1 -fixed true -x 2460 -y 344
+set_location -inst_name Clocks_and_Resets_0/PF_XCVR_REF_CLK_C1/PF_XCVR_REF_CLK_C1_rx_0/I_IO -fixed true -x 2466 -y 371
+set_location -inst_name HDMI_TOP_0/PF_TX_PLL_C0_0/PF_TX_PLL_C0_0/txpll_isnt_0 -fixed true -x 2466 -y 320
+set_location -inst_name HDMI_TOP_0/PF_XCVR_ERM_C0_rx/I_XCVR/LANE2 -fixed true -x 2461 -y 344

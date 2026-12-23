@@ -1,0 +1,49 @@
+# Microchip Physical design constraints file
+
+# Version: 2025.1 2025.1.0.14
+
+# Design Name: top 
+
+# Input Netlist Format: EDIF 
+
+# Family: PolarFire , Die: MPF300T , Package: FCG1152 , Speed grade: -1 
+
+# Date generated: Fri Apr 24 11:11:23 2026 
+
+
+#
+# Region constraints
+#
+
+
+#
+# Core cell constraints
+#
+
+set_location -inst_name Clocks_and_Resets_0/TX_DYNAMIC_VIDEO_CLK/PF_CCC_C2_0/pll_inst_0_DELAY -fixed true -x 2467 -y 376
+set_location -inst_name Clocks_and_Resets_0/PF_XCVR_REF_CLK_C1/PF_XCVR_REF_CLK_C1_rx_0/N_2_inferred_clock_RNIFVLG4 -fixed true -x 1164 -y 162
+set_location -inst_name HDMI_TOP_0/PF_XCVR_ERM_C0_rx/I_XCVR/LANE0 -fixed true -x 2460 -y 317
+set_location -inst_name Clocks_and_Resets_0/TX_DYNAMIC_VIDEO_CLK/PF_CCC_C2_0/pll_inst_0 -fixed true -x 2460 -y 377
+set_location -inst_name Clocks_and_Resets_0/TX_DYNAMIC_VIDEO_CLK/PF_CCC_C2_0/clkint_0 -fixed true -x 1166 -y 162
+#set_location -inst_name Clocks_and_Resets_0/XCVR_CDR_REF_CLK_148P5MHz/PF_CCC_C3_0/clkint_0_1 -fixed true -x 15 -y 164
+set_location -inst_name Clocks_and_Resets_0/RX_DYNAMIC_VIDEO_CLK/PF_CCC_C1_0/clkint_0/U0_RGB1 -fixed true -x 1749 -y 312
+#set_location -inst_name Clocks_and_Resets_0/XCVR_CDR_REF_CLK_148P5MHz/PF_CCC_C3_0/pll_inst_0 -fixed true -x 0 -y 5
+set_location -inst_name HDMI_TOP_0/PF_XCVR_ERM_C0_rx/I_XCVR/LANE3 -fixed true -x 2460 -y 371
+set_location -inst_name Clocks_and_Resets_0/RX_DYNAMIC_VIDEO_CLK/PF_CCC_C1_0/pll_inst_0_1 -fixed true -x 2461 -y 376
+set_location -inst_name Clocks_and_Resets_0/PF_XCVR_REF_CLK_C0/PF_XCVR_REF_CLK_C0_rx_0/I_IO -fixed true -x 2467 -y 371
+set_location -inst_name HDMI_TOP_0/PF_XCVR_ERM_C0_rx/I_XCVR/LANE1 -fixed true -x 2460 -y 344
+set_location -inst_name Clocks_and_Resets_0/PF_XCVR_REF_CLK_C1/PF_XCVR_REF_CLK_C1_rx_0/I_IO -fixed true -x 2466 -y 371
+set_location -inst_name Clocks_and_Resets_0/RX_DYNAMIC_VIDEO_CLK/PF_CCC_C1_0/clkint_0 -fixed true -x 1165 -y 162
+#set_location -inst_name Clocks_and_Resets_0/XCVR_CDR_REF_CLK_148P5MHz/PF_CCC_C3_0/pll_inst_0_1 -fixed true -x 4 -y 4
+set_location -inst_name HDMI_TOP_0/PF_TX_PLL_C0_0/PF_TX_PLL_C0_0/txpll_isnt_0 -fixed true -x 2466 -y 320
+#set_location -inst_name Clocks_and_Resets_0/XCVR_CDR_REF_CLK_148P5MHz/PF_CCC_C3_0/clkint_0/U0_RGB1 -fixed true -x 1750 -y 368
+set_location -inst_name HDMI_TOP_0/PF_XCVR_ERM_C0_rx/I_XCVR/LANE2 -fixed true -x 2461 -y 344
+set_location -inst_name Clocks_and_Resets_0/PF_XCVR_REF_CLK_C1/PF_XCVR_REF_CLK_C1_rx_0/N_2_inferred_clock_RNIFVLG4/U0_RGB1 -fixed true -x 1746 -y 204
+set_location -inst_name Clocks_and_Resets_0/TX_DYNAMIC_VIDEO_CLK/PF_CCC_C2_0/pll_inst_0_1 -fixed true -x 2465 -y 376
+set_location -inst_name Clocks_and_Resets_0/RX_DYNAMIC_VIDEO_CLK/PF_CCC_C1_0/pll_inst_0_DELAY -fixed true -x 2468 -y 376
+set_location -inst_name Clocks_and_Resets_0/TX_DYNAMIC_VIDEO_CLK/PF_CCC_C2_0/clkint_0_1 -fixed true -x 2450 -y 164
+#set_location -inst_name Clocks_and_Resets_0/XCVR_CDR_REF_CLK_148P5MHz/PF_CCC_C3_0/pll_inst_0_DELAY -fixed true -x 7 -y 4
+#set_location -inst_name Clocks_and_Resets_0/XCVR_CDR_REF_CLK_148P5MHz/PF_CCC_C3_0/clkint_0 -fixed true -x 1167 -y 162
+set_location -inst_name Clocks_and_Resets_0/RX_DYNAMIC_VIDEO_CLK/PF_CCC_C1_0/pll_inst_0 -fixed true -x 2461 -y 377
+set_location -inst_name Clocks_and_Resets_0/TX_DYNAMIC_VIDEO_CLK/PF_CCC_C2_0/clkint_0/U0_RGB1 -fixed true -x 1741 -y 314
+set_location -inst_name Clocks_and_Resets_0/RX_DYNAMIC_VIDEO_CLK/PF_CCC_C1_0/clkint_0_1 -fixed true -x 2449 -y 164
